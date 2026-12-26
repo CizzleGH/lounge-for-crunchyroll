@@ -22,6 +22,21 @@ Check the synopsis and season count, then open Episodes & details on Crunchyroll
 
 Screenshots show the signed-out app. Titles and availability vary by region and date. The images omit the bottom notices for readability.
 
+## TV player
+
+Crunchyroll has an orange timeline and centered playback buttons. From Play, move up and then right to the settings gear.
+
+- **A / Cross** reveals hidden controls. Press again on Play or Pause to toggle playback.
+- **B / Circle** cancels a seek or closes a panel. Hide the controls before backing out of the video.
+- **LB / RB** or **L1 / R1** previews a ten-second jump. Hold to repeat. Press **A** to commit or **B** to cancel. Left and right also seek when the timeline has focus or the controls are hidden.
+- **Settings** includes mute and restart for on-demand video. Audio and subtitle options, Skip Intro and Next Episode depend on the controls exposed by the service.
+
+The overlay activates on compatible watch pages. Use **View / F10 → Use standard website** for the service’s own interface.
+
+![Lounge for Crunchyroll player with a sample clip](docs/player.jpg)
+
+This is the running app with a local test clip, example episode labels and a simulated Next Episode prompt. Image credit goes to [NASA / Bill Anders, Apollo 8](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/). The controls draw on [Crunchyroll’s player controls](https://help.crunchyroll.com/hc/article_attachments/22934571540756) and [settings](https://help.crunchyroll.com/hc/article_attachments/22934571538836).
+
 ## Controls
 
 | Controller | Keyboard | Action |
@@ -33,7 +48,7 @@ Screenshots show the signed-out app. Titles and availability vary by region and 
 | View / Create | F10 | Open Lounge settings |
 | Menu / Options | F11 | Toggle full screen |
 
-Use **Menu → Account** to reach Crunchyroll sign-in. First-run privacy and terms prompts belong to Crunchyroll. Use a mouse if a prompt needs it. You can use a keyboard and mouse for account forms. On compatible players, A toggles play and pause, and left or right seeks ten seconds. The provider controls which player functions are available.
+Use **Menu → Account** to reach Crunchyroll sign-in. First-run privacy and terms prompts belong to Crunchyroll. Use a mouse if a prompt needs it. You can use a keyboard and mouse for account forms.
 
 Open **Lounge** to change hardware acceleration (restart required), switch to the standard website or open Edge. If a page changes and the TV layout is unavailable, the app can still display the service’s website.
 
