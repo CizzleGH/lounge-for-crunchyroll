@@ -1,0 +1,63 @@
+# Lounge for Crunchyroll
+
+Explore Crunchyroll from the couch on a Windows PC. Browse categories with the orange focus bar, move through a five-column poster grid and preview a series before opening its episodes.
+
+**[Download for Windows x64](https://github.com/CizzleGH/lounge-for-crunchyroll/releases/latest/download/Lounge-for-Crunchyroll-Windows-x64.exe)** &nbsp; · &nbsp; [Release notes](https://github.com/CizzleGH/lounge-for-crunchyroll/releases/latest)
+
+Save the single EXE in a folder you can write to and run it. No ZIP, installer or separate artwork folder is needed. The binary is unsigned.
+
+Windows 10 or 11, x64, with [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and an internet connection.
+
+## Browse
+
+Choose a category on the left and move right into the five-column poster grid.
+
+![Lounge for Crunchyroll — Browse](docs/c-browse.jpg)
+
+## Series preview
+
+Check the synopsis and season count, then open Episodes & details on Crunchyroll.
+
+![Lounge for Crunchyroll — Series preview](docs/c-details.jpg)
+
+Screenshots show the signed-out app. Titles and availability vary by region and date. The images omit the bottom notices for readability.
+
+## Controls
+
+| Controller | Keyboard | Action |
+|---|---|---|
+| D-pad or left stick | Arrow keys | Move focus |
+| A / Cross | Enter | Select |
+| B / Circle | Esc | Go back or close a panel |
+| Y / Triangle | / | Search |
+| View / Create | F10 | Open Lounge settings |
+| Menu / Options | F11 | Toggle full screen |
+
+Use **Menu → Account** to reach Crunchyroll sign-in. First-run privacy and terms prompts belong to Crunchyroll. Use a mouse if a prompt needs it. You can use a keyboard and mouse for account forms. On compatible players, A toggles play and pause, and left or right seeks ten seconds. The provider controls which player functions are available.
+
+Open **Lounge** to change hardware acceleration (restart required), switch to the standard website or open Edge. If a page changes and the TV layout is unavailable, the app can still display the service’s website.
+
+## Account and playback
+
+This is an independent app. Crunchyroll handles sign-in, subscriptions and playback on its own pages. Lounge has no login server and grants no free access to paid content. You need your own account and any subscription required for what you watch. The app uses a dedicated local WebView2 profile in `%LOCALAPPDATA%\LoungeForCrunchyroll`. Sign out on shared PCs.
+
+Tested on signed-out pages with simulated controller input. Signed-in screens, protected playback and physical controllers have not been verified. If playback is unavailable, use **Open in Microsoft Edge** in the Lounge menu. You may need to sign in again in Edge.
+
+## Automatic updates
+
+The release EXE checks this repository for a newer stable release at startup. It verifies the expected asset URL, size and GitHub SHA-256 digest before replacing the EXE. Restart to run the new version. Keep the app in a writable NTFS folder. Set the environment variable `LOUNGE_DISABLE_UPDATES=1` before launch to opt out.
+
+## Build from source
+
+Install stable Rust for Windows MSVC, the Visual Studio C++ build tools and a Windows SDK. Run PowerShell in this folder.
+
+```powershell
+.\Build.ps1
+cargo test --locked --all-features
+```
+
+The output is `dist/Lounge-for-Crunchyroll-Windows-x64.exe`. Local builds leave automatic updates off by default. Use `.\Build.ps1 -GitHubUpdates` to follow this repository’s releases. Forks should change the repository and asset constants in `src/updates.rs` first.
+
+## Console references
+
+The orange focus bar, poster grid and series preview draw on Crunchyroll’s screenshots for [Xbox](https://www.crunchyroll.com/news/latest/2023/2/16/crunchyroll-launches-new-xbox-app-for-improved-user-experience) and [PlayStation 4](https://www.crunchyroll.com/news/latest/2022/8/11/crunchyrolls-new-ps4-app-makes-it-even-easier-to-customize-your-experience). This Windows interface is unofficial and is not affiliated with or endorsed by Crunchyroll. Artwork and trademarks belong to their respective owners.
